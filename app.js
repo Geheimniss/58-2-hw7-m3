@@ -6,7 +6,6 @@ class User {
     }
 }
 
-// Массив пользователей (создан через класс User)
 const users = [
     new User("admin", "1234", "Администратор"),
     new User("user", "qwerty", "Обычный пользователь"),
@@ -23,7 +22,6 @@ form.addEventListener("submit", (event) => {
     const login = loginInput.value.trim();
     const password = passwordInput.value;
 
-    // find ищет первого подходящего пользователя
     const foundUser = users.find(u => u.login === login && u.password === password);
 
     if (foundUser) {
